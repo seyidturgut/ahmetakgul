@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-medical-teal: #0f4c5c;
+  --color-medical-mint: #e0f2f1;
+  --color-medical-turquoise: #20acbd;
+  --color-medical-dark: #0a262e;
+
+  --font-heading: "Outfit", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 2rem;
+
+  --shadow-premium: 0 10px 40px -10px rgba(15, 76, 92, 0.1);
+  --shadow-premium-hover: 0 20px 50px -12px rgba(15, 76, 92, 0.15);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0a262e;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+.glass-panel {
+  background-color: rgba(255, 255, 255, 0.7);
+  @apply backdrop-blur-xl border border-white/20;
+}
